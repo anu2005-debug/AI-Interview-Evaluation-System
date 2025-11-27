@@ -1,0 +1,14 @@
+langchain
+langgraph
+langsmith
+openai
+langchain-openai
+langchain-community
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+python-dotenv
+loguru
